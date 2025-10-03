@@ -1,0 +1,2 @@
+learning_rate,momentum,batch_size,avg_val_loss,std_val_loss
+0.1,0.9,64,0.0016548046440446047,0.0

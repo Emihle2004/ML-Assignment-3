@@ -1,0 +1,42 @@
+sgd:
+  search_space:
+    learning_rate: [0.001, 0.005, 0.01, 0.05, 0.1]
+    momentum: [0.0, 0.5, 0.9]                      
+    batch_size: [32, 64]                            
+ 
+  
+  optimal_params:
+    iris: null 
+    breast_cancer: null
+    creditcard: null
+    concrete: null
+    housing: null
+    bike: null
+
+scg:
+  search_space:
+    sigma: [1e-4, 1e-5, 1e-6]           
+    lambda_init: [1e-5, 1e-6, 1e-7]     
+  
+  optimal_params:
+    iris: null 
+    breast_cancer: null
+    creditcard: null
+    concrete: null
+    housing: null
+    bike: null
+
+leapfrog:
+  search_space:
+    dt_initial: [0.1, 0.5]           
+    delta: [1.0, 3.0, 10.0]                             
+    delta_1: [0.001]                 
+    m: [3]                           
+  
+  optimal_params:
+    iris: null 
+    breast_cancer: null
+    creditcard: null
+    concrete: null
+    housing: null
+    bike: null

@@ -1,0 +1,34 @@
+classification:
+  iris:
+    path: "data/classification/Iris.csv"
+    target_column: "Species"
+    problem_type: "classification"
+    n_classes: 3
+    
+  breast_cancer:
+    path: "data/classification/breast_cancer.csv"
+    target_column: "diagnosis"
+    problem_type: "classification"
+    n_classes: 2
+    
+  creditcard:
+    path: "data/classification/creditcard.csv"
+    target_column: "Class"
+    problem_type: "classification"
+    n_classes: 2
+
+regression:
+  concrete:
+    path: "data/regression/concrete_data.csv"
+    target_column: "concrete_compressive_strength"
+    problem_type: "regression"
+    
+  housing:
+    path: "data/regression/housing.csv"
+    target_column: "MEDV"
+    problem_type: "regression"
+    
+  bike:
+    path: "data/regression/hour.csv"
+    target_column: "cnt"
+    problem_type: "regression"
